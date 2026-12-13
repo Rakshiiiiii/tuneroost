@@ -1,0 +1,3 @@
+[
+  {"id":"demo","name":"My stream","country":"IN","quality":"1080p","url":"https://example.com/live.m3u8","categories":["Demo"],"preferred":true,"headers":{}}
+]
